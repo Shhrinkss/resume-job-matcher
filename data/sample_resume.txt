@@ -1,0 +1,24 @@
+SAMPLE RESUME - fictional student, made only for testing this project.
+
+Name: Sample Student
+Course: Bachelor of Computer Applications (second year)
+
+Summary
+Second-year BCA student interested in data analytics. I enjoy working
+with data in Python and turning raw numbers into simple charts and
+reports that are easy to understand.
+
+Skills
+Python, SQL, MySQL, pandas, NumPy, Matplotlib, Excel, HTML, CSS,
+Git and GitHub. Basic machine learning with scikit-learn.
+Good communication and teamwork from college group projects.
+
+Projects
+- Sales data analysis: cleaned a small sales dataset with pandas and
+  made monthly charts with Matplotlib.
+- Student marks tracker: stored marks in MySQL and wrote SQL queries
+  to find class averages and top performers.
+
+Education
+Bachelor of Computer Applications, second year.
+Relevant subjects: statistics, data analysis, database management.

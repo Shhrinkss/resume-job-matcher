@@ -1,0 +1,18 @@
+SAMPLE JOB DESCRIPTION - fictional, made only for testing this project.
+
+Role: Data Analyst Intern
+
+We are looking for a data analyst intern who can work with data and
+present findings clearly to the team.
+
+Requirements
+- Good knowledge of Python and SQL
+- Experience with pandas and Excel for data analysis
+- Data visualization skills, Power BI or Tableau is a plus
+- Basic understanding of machine learning
+- Knowledge of statistics
+- Good communication and problem solving skills
+- Familiarity with Git
+
+You will clean datasets, build simple dashboards, write SQL queries
+and share weekly reports with the team.
